@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "getting-started",
+    "title": "Getting Started with 3D",
+    "category": "Tutorial",
+    "position": [0, -1, -10],
+    "seed": 12345,
+    "contentFile": "getting-started.md"
+  },
+  {
+    "slug": "procedural-generation",
+    "title": "Procedural Generation Basics",
+    "category": "Concepts",
+    "position": [4, 0, -25],
+    "seed": 98765,
+    "contentFile": "procedural-generation.md"
+  },
+  {
+    "slug": "camera-animation",
+    "title": "Mastering Camera Animation",
+    "category": "Deep Dive",
+    "position": [-3, -2, -40],
+    "seed": 45678,
+    "contentFile": "camera-animation.md"
+  },
+  {
+    "slug": "shaders-and-materials",
+    "title": "Shaders and Materials",
+    "category": "Advanced",
+    "position": [2, 1, -55],
+    "seed": 24680,
+    "contentFile": "shaders-and-materials.md"
+  }
+]
